@@ -2,4 +2,6 @@
 venv/
 __pycache__/
 *.pyc
+*.swp
+*.save
 resume.pdf
